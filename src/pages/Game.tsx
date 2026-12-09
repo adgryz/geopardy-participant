@@ -9,7 +9,9 @@ import { Scenery } from "../festive/Scenery";
 
 import "./game.css";
 
-const TIME_TO_ANSWER = 20;
+// Musi być równe ANSWER_TIME_SECONDS w geopardy-host
+// (src/geopardy/components/AnswerTimer.tsx).
+const TIME_TO_ANSWER = 10;
 const FALSE_START_PENALTY = 2;
 
 export const Game = () => {
@@ -114,7 +116,12 @@ export const Game = () => {
         >
           {isAnswering && (
             <svg className="answerRing" viewBox="0 0 120 120" aria-hidden>
-              <circle cx="60" cy="60" r="56" />
+              <circle
+                cx="60"
+                cy="60"
+                r="56"
+                style={{ animationDuration: `${TIME_TO_ANSWER}s` }}
+              />
             </svg>
           )}
           <div className="answerButtonLabel">

@@ -17,7 +17,7 @@ export const Logo = ({
 }) => (
   <div className="logo" style={{ fontSize: size }}>
     <Sparkle className="logoStar" />
-    <div className="logoWord display goldText">Geopardy</div>
+    <div className="logoWord display goldText">Va banque</div>
     {tagline && (
       <div className="logoTagline">
         <i />

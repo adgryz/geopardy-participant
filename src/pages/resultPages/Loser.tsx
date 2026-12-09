@@ -13,7 +13,7 @@ export const Loser = () => {
         <img
           alt="pikapikasad"
           className="resultGif loserGif"
-          src="https://i.gifer.com/XZ9.gif"
+          src="https://media.tenor.com/lmA7VALYIAsAAAAM/sad-pikachu.gif"
         />
       </div>
     </div>

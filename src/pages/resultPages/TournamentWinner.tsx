@@ -14,7 +14,7 @@ export const TournamentWinner = () => {
           Udało Ci się pokonać wszystkich :)
         </div>
         <img
-          src="https://i.gifer.com/2Ce1.gif"
+          src="https://c.tenor.com/xDic2PfW958AAAAC/tenor.gif"
           className="resultGif tournamentWinnerGif"
           alt="tournamentWinnerGif"
         />
